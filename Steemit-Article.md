@@ -11,8 +11,8 @@ As a result we’ve also removed the ‘Lead’ designation to allow more contri
 * We migrated myhush.org to CloudFlare for DDoS protection
 * The new website will be released before New Year's Eve.
 
-#### Hushlist and HushNG
-The HUSH Next-generation is a all-in-one platform that includes HUSH Private Messenger, HUSH Wallet, GUI Miner and Asset Issuance. HushNG is a high-speed messaging, transaction and asset platform for the blockchain.
+#### HushNG and HushList
+The HUSH Next-Generation is an all-in-one platform that includes HUSH Private Messenger, HUSH Wallet, GUI Miner and Asset Issuance. HushNG is a high-speed messaging, transaction and asset platform for the blockchain.
 
 With HushList you can communicate via Hush transactions, you can send messages to several people simultaneously, allowing for encrypted mailing-list style messaging. 
 HushList supports any ZEC fork like HUSH, KMD, ZCL, ZEN and the upcoming BTCP. 
@@ -24,37 +24,33 @@ You can read more about HushList by following [Duke's Twitter](https://twitter.c
 
 ### Core Team
 
-The core development team consists of two members: Duke Leto and Matthew Reichardt who have been part of the project for many months.
+The core development team consists of two members: Duke Leto and Matthew Reichardt who have been part of the project for some time.
 
-David 'Radix42' Mercer is now contributing upstream of the core development team, working hard to improve Zcash GUI wallets which will be merged into Hush core when complete.
-
-Dave remains a wealth of knowledge to the project as his work on Zcash and other projects informs and guides Hush development. A heartfelt thanks from the Hush community for his efforts in getting Hush to where it is.
+David 'Radix42' Mercer is now contributing upstream of the core development team, working hard to improve Zcash GUI wallets which will be merged into Hush core when complete. Dave remains a wealth of knowledge to the project as his work on Zcash and other projects informs and guides Hush development. A heartfelt thanks from the Hush community for his efforts in getting Hush to where it is.
 
 Madbuda is also contributing and works with the team to ensure the continued success of the Hush infrastructure. His contributions thus far have been enormous and Hush continues to benefit from his presence.
 
 Lastly, Kent Sommers has opted to remain a contributor of HUSH, albeit from outside the core title. His work on HushNG, TLS and deterministic builds, and Zcash upstream integrations is invaluable to the project.
 
-The HUSH Core Team is rounded out with Iolar 'Demartini', TheTrunk, Luge, Axel 'SparkIt' Karlsson, and Tamsin ‘Clamoring’ Thorn.
+The HUSH Core Team is rounded out with Iolar (Demartini), TheTrunk, Luge, Axel, SparkIt, Karlsson, and Tamsin Thorn (clamoring).
 
-* Iolar Demartini is the front-end developer of HUSH
+* Iolar (Demartini) is the front-end developer of HUSH.
 
 * TheTrunk is a new team member of HUSH and is working with Infrastructure and Community. He created the original web wallet, managed some bitcore ports and is working on a new explorer.
 
-* Luge is the designer of HUSH, working on the site, HushNG and various network and wallet properties with Matt and Iolar among others.
+* Luge is the designer of HUSH, working on the site, HushNG, and various network and wallet properties with Matt and Iolar among others.
 
 * Axel 'SparkIt' Karlsson is a member of the HUSH team again after being away from the Community Manager role for two months. Axel will work on communication with the members of HUSH and the communication between Core Members of HUSH.
 
-* Tamsin Thorn ‘Clamoring’ is heading up the technical writing for Hush. Tamsin has deep experience in encryption and network engineering and a healthy interest in cryptocurrency. Her experience translating dev jargon to management-speak allows her to explain very technical content to non-technical audiences. Welcome Tamsin.
+* Tamsin Thorn ‘clamoring’ is heading up the technical writing for Hush. Tamsin has deep experience in encryption and network engineering and a healthy interest in cryptocurrency. Her experience translating dev jargon to management-speak allows her to explain very technical content to non-technical audiences. Welcome Tamsin.
 
 * Enormous contributions from the community continue to roll in. We would be nowhere without the growing support of all the Hushies. This is a community project and thrives as a result of everyone’s participation.
 
 ### Moving Forward
 
-The HUSH Team has been doing vast amounts of work to move Hush in the right direction. Our development is more active than ever and community interaction has been made a main priority. The upcoming few weeks will bring development tasks to close out, a re-launch of https://myhush.org and version v.1.0.13 released (including: Deterministic builds, secure nodes and updated default peers).
+The HUSH Team has been doing vast amounts of work to move Hush in the right direction. Our development is more active than ever and community interaction has been made a main priority. The next few weeks we are concentrating on closing out some development tasks, re-launching myhush.org and releasing v.1.0.13 (which will include: deterministic builds, secure nodes and updated default peers).
 
-We are also starting fresh regarding applying to exchanges. Applications will be sent after v1.0.13 has been released.
-
-One application has been sent already and that is for the Binance Community Coin of the Month-voting.
+We have re-evaluated our approach in applying to exchanges and starting to see some serious traction. Applications will be sent after v1.0.13 has been released. Our most recent application is with the Binance Community Coin of the Month-voting.
 
 To stay caught up with the HUSH Team, please visit our new [Community Dashboard](http://dashboard.myhush.org/), join our [Discord Channel](https://discord.io/hush) and follow [@myhushteam](https://twitter.com/myhushteam) on Twitter.
 

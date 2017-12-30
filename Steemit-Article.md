@@ -21,7 +21,7 @@ The HUSH Next-Generation is an all-in-one platform that includes HUSH Private Me
 
 With HushList you can communicate via Hush transactions, you can send messages to several people simultaneously, allowing for encrypted mailing-list style messaging. 
 HushList supports any ZEC fork like HUSH, KMD, ZCL, ZEN and the upcoming BTCP. 
-You can read more about HushList by following [Duke's Twitter](https://twitter.com/dukeleto/status/946480246823383041). You can find more detailed information in the whitepaper and later at [HUSH Website](https://myhush.org).
+You can read more about HushList by following [Duke's Twitter](https://twitter.com/dukeleto/status/946480246823383041). You can find more detailed information in the [whitepaper](https://github.com/leto/hushlist/blob/master/whitepaper/protocol.pdf) and later at [HUSH Website](https://myhush.org).
 
 ![](https://pbs.twimg.com/media/DSKQ9AjVQAAXXQF.jpg)
 

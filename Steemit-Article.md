@@ -10,6 +10,10 @@ As a result we’ve also removed the ‘Lead’ designation to allow more contri
 #### Infrastructure
 We migrated myhush.org to CloudFlare for DDoS protection
 
+Madbuda is working on extending hushd to be compatible with Bitcore, this allows HUSH to be used with services like BitPay, Copay, Streamium. In addition to this, insight-api will provide a simple gateway for companies to accept HUSH as payment. 
+Third-party messaging is also a possible feature with this extension of hushd, allowing for example the chat box on your website to be on the HUSH blockchain via HUSH Explorer API. 
+These features are something no other Zcash fork has for the moment but with Madbuda's work would be possible for all of the forks.
+
 We are glad to announce that the new HUSH website is released, you can find it [here](https://myhush.org).
 
 The developers behind the new website are: Luge who has been doing the web design, [Demartini](https://steemit.com/@demartini) who is taking care of front-end development, [Matt](https://steemit.com/@mreichardt) who did the back-end development.
@@ -27,11 +31,12 @@ You can read more about HushList by following [Duke's Twitter](https://twitter.c
 
 
 
+
 ### Core Team
 
 The core development team consists of three members: Duke Leto, Larry Ludlow and Matthew Reichardt who have been part of the project for some time.
 
-David 'Radix42' Mercer is now contributing upstream of the core development team, working hard to improve Zcash GUI wallets which will be merged into Hush core when complete. Dave remains a wealth of knowledge to the project as his work on Zcash and other projects informs and guides Hush development. A heartfelt thanks from the Hush community for his efforts in getting Hush to where it is.
+David 'Radix42' Mercer is now contributing upstream of the core development team, working hard to improve Zcash GUI wallets which will be merged into Hush core when complete. David remains a wealth of knowledge to the project as his work on Zcash and other projects informs and guides Hush development. A heartfelt thanks from the Hush community for his efforts in getting Hush to where it is.
 
 Lastly, Kent Sommers has opted to remain a contributor of HUSH, albeit from outside the core title. His work on HushNG, TLS and deterministic builds, and Zcash upstream integrations is invaluable to the project.
 

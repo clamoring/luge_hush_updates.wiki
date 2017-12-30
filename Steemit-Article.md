@@ -14,7 +14,7 @@ Madbuda is working on extending hushd to be compatible with Bitcore, this allows
 Third-party messaging is also a possible feature with this extension of hushd, allowing for example the chat box on your website to be on the HUSH blockchain via HUSH Explorer API. 
 These features are something no other Zcash fork has for the moment but with Madbuda's work would be possible for all of the forks.
 
-We are glad to announce that the new HUSH website is released, you can find it [here](https://myhush.org).
+We are glad to announce that the new HUSH website will be released within a few hours, you will find it [here](https://myhush.org).
 
 The developers behind the new website are: Luge who has been doing the web design, [Demartini](https://steemit.com/@demartini) who is taking care of front-end development, [Matt](https://steemit.com/@mreichardt) who did the back-end development.
 The new website covers a new design and will also include road map and whitepaper early 2018 when these are complete.

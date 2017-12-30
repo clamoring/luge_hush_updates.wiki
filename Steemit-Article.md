@@ -29,11 +29,9 @@ You can read more about HushList by following [Duke's Twitter](https://twitter.c
 
 ### Core Team
 
-The core development team consists of two members: Duke Leto and Matthew Reichardt who have been part of the project for some time.
+The core development team consists of three members: Duke Leto, Larry Ludlow and Matthew Reichardt who have been part of the project for some time.
 
 David 'Radix42' Mercer is now contributing upstream of the core development team, working hard to improve Zcash GUI wallets which will be merged into Hush core when complete. Dave remains a wealth of knowledge to the project as his work on Zcash and other projects informs and guides Hush development. A heartfelt thanks from the Hush community for his efforts in getting Hush to where it is.
-
-Madbuda is also contributing and works with the team to ensure the continued success of the Hush infrastructure. His contributions thus far have been enormous and Hush continues to benefit from his presence.
 
 Lastly, Kent Sommers has opted to remain a contributor of HUSH, albeit from outside the core title. His work on HushNG, TLS and deterministic builds, and Zcash upstream integrations is invaluable to the project.
 
@@ -64,14 +62,5 @@ Thank you for your support as we steer HUSH through these exciting times and aim
 ![](https://explorer.myhush.org/img/astronaut_hushpuppy.png)
 
 #### Links
-[Website](https://myhush.org)
-~ [Forum](https://forum.myhush.org)
-~ [Bitcointalk Thread](https://bitcointalk.org/index.php?topic=2008578)
-~ [Block Explorer](http://explorer.myhush.org/)
-~ [Config Generator](https://myhush.github.io/config-generator/)
-~ [Market Cap](https://coinmarketcap.com/currencies/hush/)
-~ [Twitter](https://twitter.com/MyHushTeam)
-~ [Facebook](https://fb.me/MyHushTeam)
-~ [Discord](https://discord.io/hush)
-~ [Reddit](https://www.reddit.com/r/Myhush/)
-~ [GitHub](https://github.com/MyHush)
+[Website](https://myhush.org) ~ [Bitcointalk Thread](https://bitcointalk.org/index.php?topic=2008578) ~ [Block Explorer](http://explorer.myhush.org/) ~ [Config Generator](https://myhush.github.io/config-generator/) ~ [Market Cap](https://coinmarketcap.com/currencies/hush/) ~ [Twitter](https://twitter.com/MyHushTeam) ~ [Facebook](https://fb.me/MyHushTeam) 
+ [Discord](https://discord.io/hush) ~ [Reddit](https://www.reddit.com/r/Myhush/) ~ [GitHub](https://github.com/MyHush)

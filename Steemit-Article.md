@@ -8,8 +8,13 @@ We’ve also reorganized the team. There was community discontent over progress,
 As a result we’ve also removed the ‘Lead’ designation to allow more contributors to participate simultaneously. The resulting progress has been significant with new initiatives in marketing, design, community and core development. Hush is now a hydra, there is no single leader and we embrace nonlinear dynamics.
 
 #### Infrastructure
-* We migrated myhush.org to CloudFlare for DDoS protection
-* The new website will be released before New Year's Eve.
+We migrated myhush.org to CloudFlare for DDoS protection
+
+We are glad to announce that the new HUSH website is released, you can find it [here](https://myhush.org).
+
+The developers behind the new website are: Luge who has been doing the web design, [Demartini](https://steemit.com/@demartini) who is taking care of front-end development, [Matt](https://steemit.com/@mreichardt) who did the back-end development.
+The new website covers a new design and will also include road map and whitepaper early 2018 when these are complete.
+It will also include a BarterDex page and an Agama page, we are very thankful for this work written by [clamoring](https://twitter.com/clamoring). 
 
 #### HushNG and HushList
 The HUSH Next-Generation is an all-in-one platform that includes HUSH Private Messenger, HUSH Wallet, GUI Miner and Asset Issuance. HushNG is a high-speed messaging, transaction and asset platform for the blockchain.

@@ -18,7 +18,7 @@ With HushList you can communicate via Hush transactions, you can send messages t
 HushList supports any ZEC fork like HUSH, KMD, ZCL, ZEN and the upcoming BTCP. 
 You can read more about HushList by following [Duke's Twitter](https://twitter.com/dukeleto/status/946480246823383041). You can find more detailed information in the whitepaper and later at [HUSH Website](https://myhush.org).
 
-https://pbs.twimg.com/media/DSKQ9AjVQAAXXQF.jpg
+![](https://pbs.twimg.com/media/DSKQ9AjVQAAXXQF.jpg)
 
 
 
@@ -60,4 +60,4 @@ To stay caught up with the HUSH Team, please visit our new [Community Dashboard]
 
 Thank you for your support as we steer HUSH through these exciting times and aim for some planet far, far away!
 
-https://explorer.myhush.org/img/astronaut_hushpuppy.png
+![](https://explorer.myhush.org/img/astronaut_hushpuppy.png)

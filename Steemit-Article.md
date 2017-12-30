@@ -62,5 +62,4 @@ Thank you for your support as we steer HUSH through these exciting times and aim
 ![](https://explorer.myhush.org/img/astronaut_hushpuppy.png)
 
 #### Links
-[Website](https://myhush.org) ~ [Bitcointalk Thread](https://bitcointalk.org/index.php?topic=2008578) ~ [Block Explorer](http://explorer.myhush.org/) ~ [Config Generator](https://myhush.github.io/config-generator/) ~ [Market Cap](https://coinmarketcap.com/currencies/hush/) ~ [Twitter](https://twitter.com/MyHushTeam) ~ [Facebook](https://fb.me/MyHushTeam) 
- [Discord](https://discord.io/hush) ~ [Reddit](https://www.reddit.com/r/Myhush/) ~ [GitHub](https://github.com/MyHush)
+[Website](https://myhush.org) ~ [Bitcointalk Thread](https://bitcointalk.org/index.php?topic=2008578) ~ [Block Explorer](http://explorer.myhush.org/) ~ [Config Generator](https://myhush.github.io/config-generator/) ~ [Market Cap](https://coinmarketcap.com/currencies/hush/) ~ [Twitter](https://twitter.com/MyHushTeam) ~ [Facebook](https://fb.me/MyHushTeam) ~ [Discord](https://discord.io/hush) ~ [Reddit](https://www.reddit.com/r/Myhush/) ~ [GitHub](https://github.com/MyHush)
